@@ -1,1 +1,1 @@
-Invention of the Bihemispheric Neuromorphic Network and Intelligent Circuits by Nader Maleki
+Invention of the Bihemispheric Neuromorphic Network and Smart Circuits by Inventor: Nader Maleki
